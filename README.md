@@ -1,50 +1,113 @@
-# Welcome to your Expo app 👋
+# 💰 CASH - Votre Compagnon Financier Intelligent
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**CASH** est une application mobile moderne conçue avec **React Native** et **Expo**, offrant une solution complète et élégante pour la gestion de vos finances personnelles et communautaires. Que ce soit pour épargner, gérer des tontines ou effectuer des paiements rapides, CASH simplifie votre vie financière avec une interface intuitive et sécurisée.
 
-## Get started
+---
 
-1. Install dependencies
+## ✨ Fonctionnalités Principales
 
-   ```bash
-   npm install
-   ```
+### 📱 Tableau de Bord & Gestion de Solde
+- **Vue d'ensemble** : Visualisez votre solde en temps réel avec des graphiques élégants.
+- **Suivi des flux** : Gestion intuitive des revenus et des dépenses.
+- **Historique** : Accès rapide à toutes vos transactions passées.
 
-2. Start the app
+### 👥 Tontines Modernisées
+- **Épargne Collective** : Créez ou rejoignez des tontines en quelques clics.
+- **Automatisation** : Gestion simplifiée des tours de rôle et des cotisations.
+- **Transparence** : Suivi en temps réel de la progression du groupe.
 
-   ```bash
-   npx expo start
-   ```
+### 🔒 Coffre-fort Personnel
+- **Objectifs d'Épargne** : Épargnez pour vos projets spécifiques avec des coffres-forts dédiés.
+- **Sécurité** : Verrouillage robuste pour protéger vos économies.
 
-In the output, you'll find options to open the app in a
+### ⚡ Paiements & QR Code
+- **Paiement Instantané** : Scannez des QR codes pour payer en un clin d'œil.
+- **Transferts P2P** : Envoyez de l'argent à vos proches instantanément.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### 🤖 Assistant IA Intégré
+- **Conseiller Financier** : Un chatbot intelligent disponible 24/7 pour répondre à vos questions.
+- **Analyse** : Conseils personnalisés basés sur vos habitudes de consommation.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### 🛡️ Sécurité Avancée
+- **Authentification Forte** : Validation par OTP (Code à usage unique).
+- **Protection Biométrique** : Support du FaceID / TouchID et code PIN.
+- **Vérification KYC** : Processus de vérification d'identité intégré.
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## 🚀 Installation et Configuration
 
+Pour faire fonctionner le projet sur votre machine, suivez ces étapes :
+
+### Prérequis
+- **Node.js** (Version 18+ recommandée)
+- **npm** ou **yarn**
+- **Expo Go** (disponible sur [App Store](https://apps.apple.com/app/expo-go/id982107779) et [Play Store](https://play.google.com/store/apps/details?id=host.exp.exponent)) ou un émulateur Android/iOS installé.
+
+### 1. Cloner le projet
 ```bash
-npm run reset-project
+git clone <url-du-repo>
+cd CASH2
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### 2. Installer les dépendances
+```bash
+npm install
+```
 
-## Learn more
+### 3. Lancer l'application
+```bash
+npx expo start
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+### 4. Ouvrir l'application
+- **Mobile** : Scannez le QR Code affiché dans votre terminal avec l'application **Expo Go**.
+- **Émulateur** : Appuyez sur `a` (Android) ou `i` (iOS) dans le terminal.
+- **Web** : Appuyez sur `w` pour ouvrir dans votre navigateur.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
+## 🛠️ Stack Technique
 
-Join our community of developers creating universal apps.
+- **Framework** : [React Native](https://reactnative.dev/)
+- **Runtime Environment** : [Expo](https://expo.dev/)
+- **Navigation** : [Expo Router](https://docs.expo.dev/router/introduction/) (Navigation basée sur le système de fichiers)
+- **Animations** : [React Native Reanimated](https://docs.swmansion.com/react-native-reanimated/)
+- **Icônes** : [Lucide React Native](https://lucide.dev/)
+- **Typage** : [TypeScript](https://www.typescriptlang.org/)
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
+
+## 📂 Structure du Projet
+
+```text
+CASH2/
+├── app/                  # Routes et pages (Expo Router)
+│   ├── (tabs)/           # Navigation principale (Accueil, Safe, Tontine, etc.)
+│   ├── ai-chat.tsx       # Interface de l'assistant IA
+│   ├── login.tsx         # Page de connexion
+│   ├── inscription.tsx   # Page d'inscription
+│   └── _layout.tsx       # Configuration globale du layout
+├── assets/               # Images, polices et ressources statiques
+├── components/           # Composants UI réutilisables
+├── data/                 # Mock data et configurations
+└── package.json          # Dépendances et scripts
+```
+
+---
+
+## 🤝 Contribution
+
+1. Create a Branch (`git checkout -b feature/AmazingFeature`)
+2. Commit your Changes (`git commit -m 'Add AmazingFeature'`)
+3. Push to the Branch (`git push origin feature/AmazingFeature`)
+4. Open a Pull Request
+
+---
+
+## 📝 Licence
+
+Distribué sous licence privée. Voir `LICENSE` pour plus d'informations.
+
+---
+*Développé avec ❤️ pour transformer votre expérience financière.*
